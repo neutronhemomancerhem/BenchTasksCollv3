@@ -1,1 +1,0 @@
-https://raw.githubusercontent.com/hkustnlp-cmyk/BenchTasksCollv3-2/finalpool/tasks/finalpool/price-tracker/docs/task.md
